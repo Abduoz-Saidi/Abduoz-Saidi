@@ -17,3 +17,7 @@ A reusable starting point for web applications. I built it to avoid rebuilding c
 ### [PicToStock | Smart Inventory System](https://github.com/Abduoz-Saidi/pictostock-showcase)
 
 A five-person graduation project that uses computer vision to help count products from photos. I led dataset collection and annotation, trained the detection model, and contributed to the administration dashboard. The linked case study shows the team’s work, my role, and the prototype’s limitations.
+
+### Atlas Project | Atlas Student
+
+An offline-first Flutter app for school students in Yemen learning English. I worked on the Arabic-first student interface, interactive lessons and exercises, and syncing course content so students can keep learning without an internet connection.
