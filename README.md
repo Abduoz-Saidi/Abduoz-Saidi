@@ -20,4 +20,4 @@ A five-person graduation project that uses computer vision to help count product
 
 ### Atlas Project | Atlas Student
 
-An offline-first Flutter app for school students in Yemen learning English. I worked on the Arabic-first student interface, interactive lessons and exercises, and syncing course content so students can keep learning without an internet connection.
+An offline-first Flutter app that helps school students in Yemen learn English through lessons, exercises, and quizzes. I led mobile development from requirements through delivery, designed the app architecture, and built local storage and content sync so students could keep learning without an internet connection. I coordinated with the backend team and oversaw code reviews, testing, and release readiness.
