@@ -6,13 +6,25 @@ I build mobile and web applications and design workflows for using AI in softwar
 
 ## Selected projects
 
-### AI TEAM FACTORY
+### AI TEAM FACTORY | Reusable AI engineering workflow
 
-A reusable workflow for working with AI coding agents across software projects. I designed separate roles for planning, implementation, and review, with clear handoffs and human approval for major decisions.
+I built AI TEAM FACTORY to solve a problem I kept running into: when one AI chat handles planning, implementation, and review, it's hard to tell who decided what, what was tested, or what still needs approval.
 
-### DEV FACTORY
+- **Roles and handoffs:** Planning, frontend, backend, and review have separate responsibilities. Each handoff records what changed, what was checked, and what the next role needs.
+- **Human approval:** The team can handle routine work within an approved plan. I keep control of major decisions and changes in scope.
+- **Reuse across projects:** The AI setup and project notes stay in a separate workspace, so the product repository can still be built and tested without the AI tooling.
 
-A reusable starting point for web applications. I built it to avoid rebuilding common features such as sign-in and permissions every time, while keeping the interface customizable for each project.
+**Example:** For a new sign-in screen, planning defines the expected behavior, frontend and backend handle their parts, and a separate review checks the result against the agreed requirements and test evidence.
+
+### DEV FACTORY | Reusable SaaS starter
+
+I built DEV FACTORY because I kept starting web apps with the same work: setting up authentication, connecting the frontend to the API, and building screens that every project needs before its unique features can begin.
+
+- **Shared foundation:** A Laravel API and a React/TypeScript frontend, with sign-in, email verification, and password reset already built into the starter.
+- **A frontend you can adapt:** Branding and UI components can be reused or changed for a new product. The starter supports Arabic and English layouts.
+- **Verified independently:** Automated checks cover the frontend, backend, and a clean export that builds without the AI or management files.
+
+**How they fit together:** DEV FACTORY gives a new web app a technical foundation. AI TEAM FACTORY gives the team a way to plan, build, and review the work. Either can be used without the other.
 
 ### [PicToStock | Smart Inventory System](https://github.com/Abduoz-Saidi/pictostock-showcase)
 
