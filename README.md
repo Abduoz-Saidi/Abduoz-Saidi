@@ -1,17 +1,19 @@
 # Hi, I'm Abdul Salam Al-Saeedi
 
-**Software Engineer | Flutter · ASP.NET · Laravel · AI Integration**
+**Software Engineer | Flutter · ASP.NET · Laravel · AI-assisted development**
 
-IT graduate (2025), interested in building mobile and web applications and integrating AI into practical workflows.
+I build mobile and web applications and design workflows for using AI in software projects. I graduated in Information Technology in 2025.
 
-## Featured project
+## Selected projects
 
-### [PicToStock — Smart Inventory System](https://github.com/Abduoz-Saidi/pictostock-showcase)
+### AI TEAM FACTORY
 
-A five-person graduation project exploring photo-assisted inventory with computer vision.
+A reusable workflow for working with AI coding agents across software projects. I designed separate roles for planning, implementation, and review, with clear handoffs and human approval for major decisions.
 
-My contribution: led dataset collection and annotation, trained the detection model, and contributed to the administration dashboard.
+### DEV FACTORY
 
-[Explore the case study, architecture, screenshots, and results →](https://github.com/Abduoz-Saidi/pictostock-showcase)
+A reusable starting point for web applications. I built it to avoid rebuilding common features such as sign-in and permissions every time, while keeping the interface customizable for each project.
 
-The showcase documents the team's system, my specific role, and the limitations of the reported model results.
+### [PicToStock | Smart Inventory System](https://github.com/Abduoz-Saidi/pictostock-showcase)
+
+A five-person graduation project that uses computer vision to help count products from photos. I led dataset collection and annotation, trained the detection model, and contributed to the administration dashboard. The linked case study shows the team’s work, my role, and the prototype’s limitations.
